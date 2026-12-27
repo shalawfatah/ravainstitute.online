@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پەیمانگای ڕاڤە | ئایندەت لە ڕاڤەوە دەست پێ دەکات</title>
+  <meta
+    name="description"
+    content="پەیمانگای ڕاڤە لە سلێمانی — خولی ئامادەکاری پۆلی ١٢ و وانەی تایبەت بۆ بەهێزکردنی خوێندکاران لە هەرێمی کوردستان."
+  />
+  <meta property="og:title" content="پەیمانگای ڕاڤە | Rava Institute" />
+  <meta
+    property="og:description"
+    content="ئایندەت لە ڕاڤەوە دەست پێ دەکات — خولی ئامادەکاری پۆلی ١٢ و وانەی تایبەت لە سلێمانی."
+  />
+  <meta property="og:image" content="assets/logo.png" />
+  <meta property="og:url" content="https://ravainstitute.online" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#101D35" />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Rava Institute Home">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.png" alt="Rava Institute Logo" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">پەیمانگای ڕاڤە</span>
+          <span class="brand-sub" data-i18n="brand.sub">RAVA INSTITUTE</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="#home" class="nav-link" data-i18n="nav.home">سەرەکی</a>
+        <a href="#why-rava" class="nav-link" data-i18n="nav.about">دەربارەمان</a>
+        <a href="#courses" class="nav-link" data-i18n="nav.courses">خولەکان</a>
+        <a href="#subjects" class="nav-link" data-i18n="nav.subjects">بابەتەکان</a>
+        <a href="#teachers" class="nav-link" data-i18n="nav.teachers">مامۆستایان</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">پەیوەندی</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="ckb" aria-pressed="true">کوردی</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="tel:07709746664" class="btn btn-primary btn-sm header-call-btn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span dir="ltr">0770 974 6664</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <nav class="mobile-nav">
+          <a href="#home" class="mobile-nav-link" data-i18n="nav.home">سەرەکی</a>
+          <a href="#why-rava" class="mobile-nav-link" data-i18n="nav.about">دەربارەمان</a>
+          <a href="#courses" class="mobile-nav-link" data-i18n="nav.courses">خولەکان</a>
+          <a href="#subjects" class="mobile-nav-link" data-i18n="nav.subjects">بابەتەکان</a>
+          <a href="#teachers" class="mobile-nav-link" data-i18n="nav.teachers">مامۆستایان</a>
+          <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">پەیوەندی</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <a href="tel:07709746664" class="btn btn-primary btn-block">
+            <span dir="ltr">0770 974 6664</span>
+          </a>
+          <a href="tel:07509746664" class="btn btn-outline-light btn-block">
+            <span dir="ltr">0750 974 6664</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span data-i18n="hero.badge">سلێمانی • عەقاری - فەرعی بەرامبەر پارک تاوەر</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            ئایندەت لە <span class="text-gradient">ڕاڤەوە</span> دەست پێ دەکات
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            پەیمانگایەکی پەروەردەیی تایبەت بۆ بەهێزکردنی خوێندکارانی هەرێمی کوردستان، بە تایبەت پۆلی ١٢ی ئامادەیی. لەگەڵ باشترین ستافی مامۆستایان بۆ بەدەستهێنانی بەرزترین نمرە لە تاقیکردنەوەی وزاری.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              <span data-i18n="hero.ctaPrimary">خۆت تۆمار بکە</span>
+              <svg class="icon-sm flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#courses" class="btn btn-outline-light btn-lg" data-i18n="hero.ctaSecondary">خولەکان ببینە</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="stat-value">12</strong>
+              <span class="stat-label" data-i18n="hero.stat1">تایبەت بە پۆلی ١٢ و وزاری</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">7</strong>
+              <span class="stat-label" data-i18n="hero.stat2">هەموو بابەتە سەرەکییەکان</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">100%</strong>
+              <span class="stat-label" data-i18n="hero.stat3">چاودێری و تاقیکردنەوەی بەردەوام</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Feature Card (Inspired by Visual Identity — 02) -->
+        <div class="hero-visual">
+          <div class="spotlight-card">
+            <div class="spotlight-ribbon" aria-hidden="true"></div>
+            <div class="spotlight-header">
+              <div class="spotlight-brand">
+                <span class="spotlight-logo-box">
+                  <img src="assets/logo.png" alt="Rava Institute" />
+                </span>
+                <div>
+                  <span class="spotlight-tag" data-i18n="hero.cardTag">خولی تایبەتی ئەمساڵ</span>
+                  <h2 class="spotlight-title" data-i18n="hero.cardTitle">خولی ئامادەکاری پۆلی ١٢</h2>
+                </div>
+              </div>
+              <span class="spotlight-grade-pill" data-i18n="hero.cardPill">پۆلی ١٢</span>
+            </div>
+
+            <ul class="spotlight-list">
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span data-i18n="hero.cardItem1">وانەی تیۆری و ڕوونکردنەوەی وردی مەنهەج</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span data-i18n="hero.cardItem2">شیکارکردنی پرسیاری نموونەیی و وزاری</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span data-i18n="hero.cardItem3">تاقیکردنەوەی هەفتانە و بەردەوام</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span data-i18n="hero.cardItem4">پشتیوانی و بەدواداچوون تا تاقیکردنەوەی کۆتایی</span>
+              </li>
+            </ul>
+
+            <div class="spotlight-footer">
+              <div class="spotlight-phones">
+                <span class="spotlight-phone-label" data-i18n="hero.cardPhoneLabel">بۆ زانیاری و ناونووسین:</span>
+                <div class="spotlight-phone-links" dir="ltr">
+                  <a href="tel:07709746664">0770 974 6664</a>
+                  <span>•</span>
+                  <a href="tel:07509746664">0750 974 6664</a>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-gold btn-sm" data-i18n="hero.cardCta">ناونووسین</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Signature Curved Divider -->
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path class="wave-gold" d="M0,45 C360,115 1040,0 1440,65 L1440,110 L0,110 Z"></path>
+          <path class="wave-white" d="M0,65 C380,125 1060,18 1440,80 L1440,110 L0,110 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Why Rava Institute -->
+    <section class="section section-light" id="why-rava">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="why.eyebrow">بۆچی پەیمانگای ڕاڤە؟</span>
+          <h2 class="section-title" data-i18n="why.title">متمانە و سەرکەوتن بە شێوازێکی زانستی</h2>
+          <p class="section-desc" data-i18n="why.desc">
+            ئێمە تەنها وانە ناڵێینەوە، بەڵکو پلانێکی تەواو بۆ بەهێزکردنی خوێندکار و ئامادەکردنی بۆ بەرزترین ئەنجام دادەڕێژین.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3 data-i18n="why.f1Title">مامۆستایانی خاوەن ئەزموون</h3>
+            <p data-i18n="why.f1Desc">ستافێکی هەڵبژێردراو لە باشترین مامۆستایانی سلێمانی کە ئەزموونی چەندین ساڵەیان لە وانەوتنەوەی پۆلی ١٢ هەیە.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="why.f2Title">شێوازی سادە و زانستی</h3>
+            <p data-i18n="why.f2Desc">تێگەیاندنی قووڵی بابەتەکان بە زمانێکی سادە و ڕوون، لەگەڵ شیکاری هەنگاو بە هەنگاوی پرسیارە وزارییەکان.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <h3 data-i18n="why.f3Title">تاقیکردنەوەی هەفتانە</h3>
+            <p data-i18n="why.f3Desc">هەڵسەنگاندنی بەردەوام لە ڕێگەی تاقیکردنەوەی هەفتانە و مانگانەوە بۆ دڵنیابوون لە پێشکەوتنی هەموو خوێندکارێک.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 data-i18n="why.f4Title">گرووپی تایبەت و چاودێری</h3>
+            <p data-i18n="why.f4Desc">ژینگەیەکی ئارام لە ناوچەی عەقاری سلێمانی لەگەڵ گرنگیدانی تاکەکەسی بە خاڵە لاوازەکانی هەر خوێندکارێک.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses & Programs Section -->
+    <section class="section section-soft" id="courses">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="courses.eyebrow">خول و پرۆگرامەکان</span>
+          <h2 class="section-title" data-i18n="courses.title">خولەکانی پەیمانگای ڕاڤە</h2>
+          <p class="section-desc" data-i18n="courses.desc">
+            خولی هەمەجۆر و تایبەت بۆ هەموو قۆناغەکان، بە ئامانجی بەرزکردنەوەی ئاستی زانستی و ئامادەکاری تەواو بۆ تاقیکردنەوەکان.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Course Categories">
+          <button type="button" class="filter-pill active" data-course-filter="all" data-i18n="courses.filterAll">هەموو خولەکان</button>
+          <button type="button" class="filter-pill" data-course-filter="grade12" data-i18n="courses.filter12">پۆلی ١٢</button>
+          <button type="button" class="filter-pill" data-course-filter="grades711" data-i18n="courses.filter711">پۆلی ٧ - ١١</button>
+          <button type="button" class="filter-pill" data-course-filter="special" data-i18n="courses.filterSpecial">دەرەکی و تایبەت</button>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Course 1: Featured 12th Grade -->
+          <article class="course-card course-featured" data-category="grade12">
+            <div class="course-top">
+              <span class="course-badge badge-orange" data-i18n="courses.c1Badge">سەرەکیترین خول</span>
+              <span class="course-level" data-i18n="courses.c1Level">پۆلی ١٢</span>
+            </div>
+            <h3 data-i18n="courses.c1Title">خولی ئامادەکاری پۆلی ١٢ (وزاری)</h3>
+            <p data-i18n="courses.c1Desc">
+              داپۆشینی تەواوی مەنهەجی پۆلی ١٢ بۆ سەرجەم بابەتەکان لەگەڵ شیکاری پرسیاری وزاری، تاقیکردنەوەی هەفتانە، و پشتیوانی تا تاقیکردنەوەی کۆتایی.
+            </p>
+            <ul class="course-meta">
+              <li data-i18n="courses.c1M1">وانەی تیۆری و کرداری</li>
+              <li data-i18n="courses.c1M2">تاقیکردنەوەی بەردەوام</li>
+              <li data-i18n="courses.c1M3">بەردەوام تا وزاری</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block course-enroll-btn" data-course-select="grade12" data-i18n="courses.enroll">زانیاری و ناونووسین</a>
+          </article>
+
+          <!-- Course 2: Winter & Semester Review -->
+          <article class="course-card" data-category="grade12 special">
+            <div class="course-top">
+              <span class="course-badge badge-navy" data-i18n="courses.c2Badge">خولی زستانە</span>
+              <span class="course-level" data-i18n="courses.c2Level">١ یان ٢ بابەت</span>
+            </div>
+            <h3 data-i18n="courses.c2Title">خولی زستانە، دەرەکی و تحسین معدل</h3>
+            <p data-i18n="courses.c2Desc">
+              تایبەت بە خوێندکارانی دەرەکی، تحسین معدل، یان ئەوانەی دەیانەوێت لە یەک بابەت یان دوو بابەتدا خۆیان بەهێز بکەن بۆ وەرزی یەکەم و دووەم.
+            </p>
+            <ul class="course-meta">
+              <li data-i18n="courses.c2M1">هەڵبژاردنی یەک یان دوو بابەت</li>
+              <li data-i18n="courses.c2M2">گرووپی تایبەت بۆ دەرەکی</li>
+              <li data-i18n="courses.c2M3">پێداچوونەوەی چڕ</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-navy btn-block course-enroll-btn" data-course-select="winter" data-i18n="courses.enroll">زانیاری و ناونووسین</a>
+          </article>
+
+          <!-- Course 3: 11th Grade -->
+          <article class="course-card" data-category="grades711">
+            <div class="course-top">
+              <span class="course-badge badge-gold" data-i18n="courses.c3Badge">پۆلی ١١</span>
+              <span class="course-level" data-i18n="courses.c3Level">ئامادەکاری</span>
+            </div>
+            <h3 data-i18n="courses.c3Title">خولی ئامادەکاری پۆلی ١١</h3>
+            <p data-i18n="courses.c3Desc">
+              بنیاتنانی بناغەیەکی بەهێز لە بابەتە زانستییەکان و زمانەکاندا بۆ ئەوەی خوێندکار بە متمانەی تەواوەوە بچێتە پۆلی ١٢.
+            </p>
+            <ul class="course-meta">
+              <li data-i18n="courses.c3M1">ئامادەکاری بۆ تاقیکردنەوەکانی ٦٠ نمرە</li>
+              <li data-i18n="courses.c3M2">بەهێزکردنی بنچینەکان</li>
+              <li data-i18n="courses.c3M3">تاقیکردنەوەی نموونەیی</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-navy btn-block course-enroll-btn" data-course-select="grade11" data-i18n="courses.enroll">زانیاری و ناونووسین</a>
+          </article>
+
+          <!-- Course 4: Grades 7-8-9 -->
+          <article class="course-card" data-category="grades711">
+            <div class="course-top">
+              <span class="course-badge badge-navy" data-i18n="courses.c4Badge">بنەڕەتی</span>
+              <span class="course-level" data-i18n="courses.c4Level">پۆلی ٧ - ٨ - ٩</span>
+            </div>
+            <h3 data-i18n="courses.c4Title">کۆرسی تایبەتی پۆلی ٧ و ٨ و ٩</h3>
+            <p data-i18n="courses.c4Desc">
+              بەهێزکردنی خوێندکارانی قۆناغی بنەڕەتی بە تایبەت لە بیرکاری و ئینگلیزی و ئامادەکردنی پۆلی ٩ بۆ تاقیکردنەوە نیشتمانییەکان.
+            </p>
+            <ul class="course-meta">
+              <li data-i18n="courses.c4M1">بیرکاری و ئینگلیزی چڕ</li>
+              <li data-i18n="courses.c4M2">ئامادەکاری تاقیکردنەوەی ٢٠ و ٦٠ نمرە</li>
+              <li data-i18n="courses.c4M3">فێرکردنی سادە و سەرنجڕاکێش</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-navy btn-block course-enroll-btn" data-course-select="grades79" data-i18n="courses.enroll">زانیاری و ناونووسین</a>
+          </article>
+
+          <!-- Course 5: Foundation Workshops -->
+          <article class="course-card" data-category="grade12 grades711">
+            <div class="course-top">
+              <span class="course-badge badge-orange" data-i18n="courses.c5Badge">خولی بنچینەیی</span>
+              <span class="course-level" data-i18n="courses.c5Level">پێش وەرز</span>
+            </div>
+            <h3 data-i18n="courses.c5Title">خولی بنچینەکانی بیرکاری و ئینگلیزی</h3>
+            <p data-i18n="courses.c5Desc">
+              خول و وۆرکشۆپی تایبەت و بێ بەرامبەر لە پێش دەستپێکی وەرزەکان بۆ بەهێزکردنی بنەما سەرەکییەکانی بیرکاری و زمانی ئینگلیزی.
+            </p>
+            <ul class="course-meta">
+              <li data-i18n="courses.c5M1">چارەسەرکردنی کێشە بنچینەییەکان</li>
+              <li data-i18n="courses.c5M2">خولی وەرزی و بێ بەرامبەر</li>
+              <li data-i18n="courses.c5M3">گونجاو بۆ پۆلی ١١ و ١٢</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-navy btn-block course-enroll-btn" data-course-select="foundation" data-i18n="courses.enroll">زانیاری و ناونووسین</a>
+          </article>
+
+          <!-- Course 6: Private Tutoring -->
+          <article class="course-card" data-category="special">
+            <div class="course-top">
+              <span class="course-badge badge-gold" data-i18n="courses.c6Badge">وانەی تایبەت</span>
+              <span class="course-level" data-i18n="courses.c6Level">تاکەکەسی</span>
+            </div>
+            <h3 data-i18n="courses.c6Title">وانەی تایبەت و بەدواداچوونی تاکەکەسی</h3>
+            <p data-i18n="courses.c6Desc">
+              کاتی گونجاو و پلانی خوێندنی تایبەت بۆ ئەو خوێندکارانەی پێویستیان بە گرنگیدانی زیاتر و شیکردنەوەی تایبەت هەیە.
+            </p>
+            <ul class="course-meta">
+              <li data-i18n="courses.c6M1">پلانی خوێندنی تایبەت</li>
+              <li data-i18n="courses.c6M2">کاتی نەرم و گونجاو</li>
+              <li data-i18n="courses.c6M3">ڕاپۆرتی بەردەوام بۆ خێزان</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-navy btn-block course-enroll-btn" data-course-select="private" data-i18n="courses.enroll">زانیاری و ناونووسین</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subjects Section (Deep Navy Brand Surface) -->
+    <section class="section section-dark" id="subjects">
+      <div class="section-dark-pattern" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow" data-i18n="subjects.eyebrow">بابەتە خوێندراوەکان</span>
+          <h2 class="section-title" data-i18n="subjects.title">هەموو بابەتە سەرەکییەکانی پۆلی ١٢</h2>
+          <p class="section-desc" data-i18n="subjects.desc">
+            کرتە لە هەر بابەتێک بکە بۆ بینینی مامۆستا پسپۆڕەکانی ئەو بابەتە لە پەیمانگای ڕاڤە.
+          </p>
+        </div>
+
+        <div class="subjects-grid">
+          <button type="button" class="subject-card" data-jump-subject="math">
+            <span class="subject-icon">∑</span>
+            <strong data-i18n="subjects.math">بیرکاری</strong>
+            <span class="subject-hint" data-i18n="subjects.mathSub">Mathematics</span>
+          </button>
+
+          <button type="button" class="subject-card" data-jump-subject="physics">
+            <span class="subject-icon">⚛</span>
+            <strong data-i18n="subjects.physics">فیزیا</strong>
+            <span class="subject-hint" data-i18n="subjects.physicsSub">Physics</span>
+          </button>
+
+          <button type="button" class="subject-card" data-jump-subject="chemistry">
+            <span class="subject-icon">⚗</span>
+            <strong data-i18n="subjects.chemistry">کیمیا</strong>
+            <span class="subject-hint" data-i18n="subjects.chemistrySub">Chemistry</span>
+          </button>
+
+          <button type="button" class="subject-card" data-jump-subject="biology">
+            <span class="subject-icon">🧬</span>
+            <strong data-i18n="subjects.biology">زیندەزانی</strong>
+            <span class="subject-hint" data-i18n="subjects.biologySub">Biology</span>
+          </button>
+
+          <button type="button" class="subject-card" data-jump-subject="english">
+            <span class="subject-icon">Aa</span>
+            <strong data-i18n="subjects.english">ئینگلیزی</strong>
+            <span class="subject-hint" data-i18n="subjects.englishSub">English</span>
+          </button>
+
+          <button type="button" class="subject-card" data-jump-subject="arabic">
+            <span class="subject-icon">ض</span>
+            <strong data-i18n="subjects.arabic">عەرەبی</strong>
+            <span class="subject-hint" data-i18n="subjects.arabicSub">Arabic</span>
+          </button>
+
+          <button type="button" class="subject-card" data-jump-subject="kurdish">
+            <span class="subject-icon">ڕ</span>
+            <strong data-i18n="subjects.kurdish">کوردی</strong>
+            <span class="subject-hint" data-i18n="subjects.kurdishSub">Kurdish</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teachers / Faculty Section -->
+    <section class="section section-light" id="teachers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="teachers.eyebrow">ستافی مامۆستایان</span>
+          <h2 class="section-title" data-i18n="teachers.title">لەگەڵ باشترین ستافی مامۆستایان بخوێنە</h2>
+          <p class="section-desc" data-i18n="teachers.desc">
+            مامۆستایانی پسپۆڕ و بەئەزموون لە هەموو بابەتەکاندا بۆ گەیاندنی خوێندکار بە بەرزترین ئاستی تێگەیشتن.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter Teachers by Subject" id="teacherFilterBar">
+          <button type="button" class="filter-pill active" data-teacher-filter="all" data-i18n="teachers.filterAll">هەمووی</button>
+          <button type="button" class="filter-pill" data-teacher-filter="math" data-i18n="subjects.math">بیرکاری</button>
+          <button type="button" class="filter-pill" data-teacher-filter="physics" data-i18n="subjects.physics">فیزیا</button>
+          <button type="button" class="filter-pill" data-teacher-filter="chemistry" data-i18n="subjects.chemistry">کیمیا</button>
+          <button type="button" class="filter-pill" data-teacher-filter="biology" data-i18n="subjects.biology">زیندەزانی</button>
+          <button type="button" class="filter-pill" data-teacher-filter="english" data-i18n="subjects.english">ئینگلیزی</button>
+          <button type="button" class="filter-pill" data-teacher-filter="arabic" data-i18n="subjects.arabic">عەرەبی</button>
+          <button type="button" class="filter-pill" data-teacher-filter="kurdish" data-i18n="subjects.kurdish">کوردی</button>
+        </div>
+
+        <div class="teachers-grid" id="teachersGrid">
+          <!-- Populated dynamically from app.js so all 3 languages stay synchronized -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Success Roadmap -->
+    <section class="section section-soft" id="journey">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="journey.eyebrow">سیستەمی خوێندن</span>
+          <h2 class="section-title" data-i18n="journey.title">هەنگاو بە هەنگاو بەرەو نمرەی بەرز</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="journey.s1Title">تۆمارکردن و هەڵسەنگاندن</h3>
+            <p data-i18n="journey.s1Desc">دیاریکردنی ئاستی خوێندکار و دانانی لە گرووپی گونجاودا بەپێی پۆل و بابەتە پێویستەکان.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="journey.s2Title">وانەوتنەوەی بنچینەیی و ورد</h3>
+            <p data-i18n="journey.s2Desc">ڕوونکردنەوەی هەموو بەشەکانی مەنهەج بە شێوەیەکی سادە و زانستی بەبێ هێشتنەوەی هیچ کەلێنێک.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="journey.s3Title">تاقیکردنەوەی هەفتانە و وزاری</h3>
+            <p data-i18n="journey.s3Desc">ڕاهێنانی بەردەوام لەسەر پرسیاری نموونەیی و وزاری ساڵانی پێشوو بۆ شکاندنی ترسی تاقیکردنەوە.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="journey.s4Title">پشتیوانی تا ڕۆژی کۆتایی</h3>
+            <p data-i18n="journey.s4Desc">بەدواداچوونی بەردەوام و پێداچوونەوەی کۆتایی لەگەڵ مامۆستایان تا تەواوبوونی تاقیکردنەوە وزارییەکان.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Registration Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-shell">
+          <!-- Contact Details Side -->
+          <div class="contact-info">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">پەیوەندیمان پێوە بکە</span>
+            <h2 class="contact-title" data-i18n="contact.title">ئامادەیت بۆ دەستپێکردن؟</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              بۆ زانیاری زیاتر دەربارەی کاتی خولەکان، خشتەی وانەکان، یان ناونووسین، پەیوەندیمان پێوە بکە یان سەردانی پەیمانگا بکە.
+            </p>
+
+            <div class="contact-cards">
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label" data-i18n="contact.phoneLabel">ژمارە تەلەفۆن</span>
+                  <div class="info-phones" dir="ltr">
+                    <a href="tel:07709746664">0770 974 6664</a>
+                    <a href="tel:07509746664">0750 974 6664</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="info-label" data-i18n="contact.addressLabel">ناونیشان</span>
+                  <p class="info-value" data-i18n="contact.addressValue">سلێمانی، عێراق — عەقاری، فەرعی بەرامبەر پارک تاوەر</p>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Park+Tower+Aqari+Sulaymaniyah+Iraq"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-link"
+                    data-i18n="contact.mapLink"
+                  >
+                    کردنەوە لە Google Maps ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-block">
+              <span class="info-label" data-i18n="contact.socialLabel">تۆڕە کۆمەڵایەتییەکانمان</span>
+              <div class="social-links">
+                <a
+                  href="https://www.facebook.com/rava.institute"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Rava Institute on Facebook"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+
+                <a
+                  href="https://www.instagram.com/rava_institute/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Rava Institute on Instagram"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+
+                <button
+                  type="button"
+                  class="social-btn social-btn-soon"
+                  id="tiktokBtn"
+                  aria-label="TikTok Coming Soon"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.87a8.16 8.16 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.3z"/>
+                  </svg>
+                  <span>TikTok</span>
+                  <span class="soon-tag" data-i18n="contact.comingSoon">بەم زووانە</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Registration / Inquiry Form Side -->
+          <div class="contact-form-card">
+            <h3 class="form-title" data-i18n="form.title">فۆڕمی ناونووسینی خێرا</h3>
+            <p class="form-subtitle" data-i18n="form.subtitle">
+              زانیارییەکانت بنووسە و ڕاستەوخۆ لە ڕێگەی واتسئەپەوە بینێرە بۆ ستافی پەیمانگای ڕاڤە.
+            </p>
+
+            <form id="registrationForm" novalidate>
+              <div class="form-group">
+                <label for="studentName" data-i18n="form.nameLabel">ناوی سیانی خوێندکار</label>
+                <input
+                  type="text"
+                  id="studentName"
+                  name="studentName"
+                  required
+                  data-i18n-placeholder="form.namePlaceholder"
+                  placeholder="بۆ نموونە: ئارام ئەحمەد"
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="studentPhone" data-i18n="form.phoneLabel">ژمارە مۆبایل</label>
+                  <input
+                    type="tel"
+                    id="studentPhone"
+                    name="studentPhone"
+                    dir="ltr"
+                    required
+                    placeholder="0770 000 0000"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="studentGrade" data-i18n="form.gradeLabel">پۆل / خول</label>
+                  <select id="studentGrade" name="studentGrade">
+                    <option value="grade12" data-i18n="form.opt12">پۆلی ١٢ (ئامادەکاری وزاری)</option>
+                    <option value="winter" data-i18n="form.optWinter">خولی زستانە / دەرەکی / تحسین معدل</option>
+                    <option value="grade11" data-i18n="form.opt11">پۆلی ١١</option>
+                    <option value="grades79" data-i18n="form.opt79">پۆلی ٧ - ٨ - ٩</option>
+                    <option value="foundation" data-i18n="form.optFoundation">خولی بنچینەیی (بیرکاری / ئینگلیزی)</option>
+                    <option value="private" data-i18n="form.optPrivate">وانەی تایبەت</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="studentMessage" data-i18n="form.messageLabel">بابەتەکان یان تێبینی (ئارەزوومەندانە)</label>
+                <textarea
+                  id="studentMessage"
+                  name="studentMessage"
+                  rows="3"
+                  data-i18n-placeholder="form.messagePlaceholder"
+                  placeholder="ئەو بابەتانەی دەتەوێت تێیاندا بەشدار بیت بنووسە..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="form.submit">
+                ناردنی داواکاری لە ڕێگەی WhatsApp
+              </button>
+
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-logo-wrap">
+            <img src="assets/logo.png" alt="Rava Institute Logo" class="brand-logo" />
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand.name">پەیمانگای ڕاڤە</span>
+            <span class="brand-sub" data-i18n="brand.sub">RAVA INSTITUTE</span>
+          </span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          ئایندەت لە ڕاڤەوە دەست پێ دەکات — پەیمانگایەکی تایبەت بە خولەکانی پۆلی ١٢ و بەهێزکردنی خوێندکاران لە سلێمانی.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.linksTitle">بەشەکان</h4>
+        <ul>
+          <li><a href="#home" data-i18n="nav.home">سەرەکی</a></li>
+          <li><a href="#why-rava" data-i18n="nav.about">دەربارەمان</a></li>
+          <li><a href="#courses" data-i18n="nav.courses">خولەکان</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">بابەتەکان</a></li>
+          <li><a href="#teachers" data-i18n="nav.teachers">مامۆستایان</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.contactTitle">پەیوەندی</h4>
+        <ul>
+          <li dir="ltr"><a href="tel:07709746664">0770 974 6664</a></li>
+          <li dir="ltr"><a href="tel:07509746664">0750 974 6664</a></li>
+          <li data-i18n="contact.addressValue">سلێمانی، عێراق — عەقاری، فەرعی بەرامبەر پارک تاوەر</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">© ٢٠٢٦ پەیمانگای ڕاڤە — هەموو مافەکان پارێزراون.</p>
+      <a href="https://ravainstitute.online" class="footer-domain" dir="ltr">ravainstitute.online</a>
+    </div>
+  </footer>
+
+  <!-- Toast notification for TikTok / feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

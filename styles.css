@@ -199,6 +199,7 @@ html[dir="rtl"] .flip-rtl {
   justify-content: space-between;
   gap: 1rem;
   min-height: 76px;
+  direction: rtl;
 }
 
 .brand {
@@ -252,6 +253,10 @@ html[dir="rtl"] .flip-rtl {
   gap: 0.35rem;
 }
 
+html[dir="ltr"] .nav-desktop {
+  direction: ltr;
+}
+
 .nav-link {
   color: var(--text-on-dark);
   font-size: 0.93rem;
@@ -299,6 +304,18 @@ html[dir="rtl"] .flip-rtl {
 .lang-btn.active {
   background: var(--orange);
   color: var(--navy);
+}
+
+.header-call-btn {
+  line-height: 1;
+  padding-block: 0.58rem;
+}
+
+.header-call-btn span[dir="ltr"] {
+  font-family: var(--font-ltr);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  display: inline-block;
 }
 
 .menu-toggle {
